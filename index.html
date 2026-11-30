@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="5;url=https://husshusshub.duckdns.org/__hub">
+<title>Neue Adresse</title>
+<style>
+  *{box-sizing:border-box;border-radius:0}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:#161616;color:#e8e8e8;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{width:min(520px,90vw);border:1px solid #3a3a3a;background:#1e1e1e;padding:28px}
+  h1{margin:0 0 14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+  p{margin:0 0 14px;color:#bdbdbd}
+  a.btn{display:inline-block;padding:11px 20px;background:#e8e8e8;color:#161616;text-decoration:none;font-weight:600}
+  .url{word-break:break-all;color:#e8e8e8;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <h1>Huss Huss Hub // Alpha</h1>
+  <p>Hier wird nicht mehr gehusst. Die neue Adresse ist:</p>
+  <p class="url">https://husshusshub.duckdns.org/__hub</p>
+  <p>Du wirst in <b id="s">5</b> Sekunden automatisch weitergeleitet. Speichere dir am besten den neuen Link.</p>
+  <a class="btn" href="https://husshusshub.duckdns.org/__hub">Jetzt öffnen</a>
+</main>
+<script>
+  var n = 5, el = document.getElementById("s");
+  setInterval(function () { if (n > 1) el.textContent = --n; }, 1000);
+  setTimeout(function () { location.replace("https://husshusshub.duckdns.org/__hub"); }, 5000);
+</script>
+</body>
+</html>
